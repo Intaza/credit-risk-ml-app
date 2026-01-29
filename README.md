@@ -4,6 +4,9 @@ This project is a Machine Learning web application that predicts whether a custo
 
 The model was trained using a combination of real-world credit data and synthetic data to improve prediction balance and realism.
 
+**Live Demo:** [View the Project](https://huggingface.co/spaces/Intaza/credit-risk-predictor)
+---
+
 ## 🚀 Features
 - Data preprocessing and feature engineering
 - Handling class imbalance with synthetic data
